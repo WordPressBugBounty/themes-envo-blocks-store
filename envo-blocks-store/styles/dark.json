@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark",
+	"styles": {
+		"color": {
+			"background": "#16181c",
+			"text": "#eceef1"
+		},
+		"elements": {
+			"heading": {
+				"color": {
+					"text": "#eceef1"
+				}
+			}
+		},
+		"css": "body{--wp--preset--color--background:#16181c;--wp--preset--color--foreground:#eceef1;--wp--preset--color--muted:#9aa1ab;--wp--preset--color--line:#30353d;--wp--preset--color--sale:#f07878;--wp--preset--color--surface:#1d2025;--wp--preset--color--secondary:#20242a;--wp--preset--color--tint:#272c33;color-scheme:dark}:root form.variations_form table.variations select{background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23eceef1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\")}.eb-footer-store.has-foreground-background-color{background-color:#0f1114!important;color:var(--wp--preset--color--foreground)!important}.eb-footer-store .has-background-color,.eb-footer-store a{color:var(--wp--preset--color--foreground)!important}.eb-footer-store a:hover{color:var(--wp--preset--color--primary)!important}.eb-footer-store .eb-footer-store__note{background:rgba(255,255,255,.06)}.eb-footer-store .eb-footer-store__bottom{border-top-color:rgba(255,255,255,.12)}.has-background-color:not(.has-foreground-background-color):not(.has-foreground-background-color *),.has-background-color:not(.has-foreground-background-color):not(.has-foreground-background-color *) a{color:#fff!important}.wp-element-button:not(.has-text-color),.wp-block-button__link:not(.has-text-color),.wp-block-search__button{color:#fff}.wp-element-button:not(.has-text-color):hover,.wp-block-button__link:not(.has-text-color):hover{color:#fff}.wp-block-cover__background.has-foreground-background-color{background-color:#0f1114!important}.eb-feature img,.eb-header-icon img{filter:invert(1) hue-rotate(180deg)}"
+	}
+}
